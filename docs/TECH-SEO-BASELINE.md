@@ -34,3 +34,11 @@ Antes de migrar qualquer projeto, verificar compatibilidade entre Node.js, Vite,
 - https://developers.google.com/search/docs/appearance/ai-features
 - https://developers.openai.com/api/docs/bots
 - https://www.bing.com/webmasters/help/bing-webmaster-guidelines-30fba23a
+
+## R21 — correção do domínio público ativo (29/11/2026)
+
+- Evidência HTTP anterior: `https://myhostvip.vercel.app/` 200 e imagem `/social-preview.png` 200 (PNG 1200×630). O HTML anunciava `myhostvip.com` como canonical, Open Graph e imagem social; o domínio alternativo retornou título genérico "myhostvip.com", não o site publicado, e a imagem retornou 404.
+- Vercel, projeto `msolus/myhostvip`: único domínio de projeto verificado e de produção é `myhostvip.vercel.app`. Não alterar DNS nem anexar domínio externo por inferência.
+- Candidata: alinhar canonical, OG, Twitter, WebSite/Organization JSON-LD, sitemap e robots do SPA atual ao endereço público ativo. Atualizar os testes de SEO existentes, sem alterar a infraestrutura, os experimentos SSR separados, preços, checkout ou UI.
+- Se futuramente o domínio personalizado for vinculado e comprovado por HTTP, realizar migração explícita e consistente de metadados, sitemap/robots, URLs do SSR e redirects, com validação após publicação e rollback.
+- Gate pós-publicação: domínio ativo retorna 200, canonical e OG URL coincidem, ambas as imagens sociais são HTTPS públicas (200, image/png e 1200×630), sitemap/robots coerentes, sem alteração de visibilidade. Isso não prova indexação nem recomendação por IA.
