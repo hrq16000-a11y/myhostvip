@@ -9,6 +9,7 @@ const publicPaths = routes.filter((route) => route !== "/" && route !== "*");
 assert.ok(publicPaths.every((route) => /^\/[a-z0-9-]+$/.test(route)));
 
 const config = JSON.parse(read("vercel.json"));
+assert.equal(config.trailingSlash, false, "Normalize trailing slash deep links before rewrites");
 assert.deepEqual(
   config.rewrites.map(({ source }) => source).sort(),
   [...publicPaths].sort(),
