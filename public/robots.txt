@@ -16,4 +16,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://myhostvip.com/sitemap.xml
+Sitemap: https://myhostvip.vercel.app/sitemap.xml
