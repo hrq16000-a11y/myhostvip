@@ -35,3 +35,9 @@ Regras incrementais para adoção de referências visuais; preservar instruçõe
 ## Contrato de SEO, descoberta por IA e inteligência comercial — Rodadas 21–30 (28/11/2026)
 
 - Norma permanente: [docs/CONTRATO_SEO_CONHECIMENTO_IA.md](docs/CONTRATO_SEO_CONHECIMENTO_IA.md). Executar em micro-rodadas, começando por imagens sociais/metadata; depois Schema.org com auditoria, SEO técnico, conhecimento, preços reais, recomendações, simulador, analytics, autoridade temática e consolidação. Respeitar a aderência local, privacidade, dados reais, gates atuais e autorização específica de custos. Documentação não equivale a alteração funcional, merge, deploy, indexação ou recomendação por IA.
+
+## Cérebro compartilhado de referências (20/11/2026)
+
+Para novas tarefas pertinentes de motion, QA visual, acessibilidade, React ou auditoria, consultar `.agents/skills/shared-reference-intelligence/SKILL.md`. Reutilizar as regras e capacidades locais; não instalar ferramentas, copiar Gists, acionar Lovable Max, alterar dados ou publicar por esta diretriz. Em UI, usar somente efeitos úteis e preservar os gates existentes.
+
+Para mudanças de interface, prevalece o QA universal em 390/768/1440; esta referência não dispensa os contratos locais.
