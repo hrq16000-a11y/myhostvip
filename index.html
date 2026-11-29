@@ -32,13 +32,23 @@
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
+      "@id": "https://myhostvip.vercel.app/#website",
       "name": "MyHostVIP",
       "url": "https://myhostvip.vercel.app/",
       "description": "Hospedagem para sites, landing pages e WordPress. Consulte recursos e condições de cada plano.",
       "publisher": {
         "@type": "Organization",
+        "@id": "https://myhostvip.vercel.app/#organization",
         "name": "MyHostVIP",
         "url": "https://myhostvip.vercel.app/"
+      },
+      "about": {
+        "@type": "Service",
+        "@id": "https://myhostvip.vercel.app/#hosting-service",
+        "name": "Hospedagem para sites, landing pages e WordPress",
+        "serviceType": "Hospedagem de sites",
+        "url": "https://myhostvip.vercel.app/#planos",
+        "provider": { "@id": "https://myhostvip.vercel.app/#organization" }
       }
     }
     </script>
