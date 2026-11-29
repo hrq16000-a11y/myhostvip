@@ -476,3 +476,22 @@
 Hospedagem/digital: aplicar busca, contexto, persistência e CTA no suporte comercial compatível; modalidade digital é natural, sem impor presencial, evidência fotográfica, ou taxa de informática a contrato de hospedagem. Logs/prints redigidos apenas se pertinentes ao suporte; não coletar segredos.
 
 Aplique as rodadas de acordo com o negócio, sem impor módulos comerciais incompatíveis. As regras de SEO técnico e imagem social aplicam-se somente à superfície pública autorizada; Schema.org descreve entidades e conteúdo verificáveis; base de preços, simulador e recomendação devem ser adotados quando houver fonte real e aderência comercial. Sem ativar gastos, IA paga, coleta real, banco, pagamentos, DNS ou integrações novas nesta micro-rodada documental.
+
+## Extensão permanente — Fase II, rodadas 31–40 (29/11/2026)
+
+Esta extensão complementa os contratos existentes, sem iniciar automaticamente R31 nem afirmar implantação. Retomar os checkpoints reais de R21–30 primeiro; preservar o plano comercial, a SPA de produção e o piloto SSR isolado até homologação. Git e PRs são memória técnica; deployment e QA no domínio são prova de disponibilidade. Estados: planejado, documentado, em implementação, implementado, validado, integrado, publicado, verificado em produção, bloqueado ou não aplicável.
+
+| Rodada | Aplicação local no MyHostVIP |
+|---|---|
+| 31 — memória operacional | Indexar decisões, contratos, gates, SHAs, rollback e próxima ação no Git, reaproveitando AGENTS.md e docs/, sem criar outra central. |
+| 32 — busca contextual | Evoluir busca/autocomplete somente para planos, benefícios, recursos e conhecimento reais; priorizar correspondência textual, teclado e vazio útil. |
+| 33 — regional | Hospedagem e suporte são digitais; não impor geolocalização, cidade/UF ou seleção repetida sem necessidade operacional. |
+| 34 — administração | Aproveitar eventual estrutura existente; módulos compatíveis de catálogo, solicitações e conteúdo, persistência real, permissões e auditoria. Não inventar dashboard nem criar banco paralelo. |
+| 35 — atendimento/CRM | Conservar plano e origem no funil contextual; distinguir clique WhatsApp, abertura, persistência confirmada e conversão comercial. Integrar apenas sistemas autorizados. |
+| 36 — autoridade e descoberta | Identidade e dados estruturados verificáveis, conteúdo rastreável, política editorial e links úteis. FAQ somente visível e real; crawlers de busca versus treinamento; llms.txt apenas experimental. |
+| 37 — oportunidades | Priorizar consultas, CTR, páginas, busca e abandono com evidência de GSC/Bing/analytics quando disponíveis; comparar resultados reais. |
+| 38 — experiência | Preservar marca, motion, reduced-motion, comparador, funil e acessibilidade. QA 390/768/1440 quando houver alteração visual. |
+| 39 — confiabilidade | Usar gates atuais, logs sem PII/segredos, timeouts/fallbacks e rollback; sem reduzir thresholds. Triar dependências por severidade/explorabilidade, sem correção forçada automática. |
+| 40 — consolidação | Publicação incremental só após CI, árvore exata e QA aplicável; conferir domínio/release e rollback, sem confundir deploy com indexação ou recomendação. |
+
+Omitir módulos incompatíveis, não inventar preços/dados e não ativar custos, IA paga, DNS, checkout ou integrações sem autorização específica. Registrar por micro-rodada projeto, PR, HEAD, merge, teste, release, URL, evidência, rollback e bloqueio. Classificar cada pilar a partir de evidência, não de percentuais arbitrários.
