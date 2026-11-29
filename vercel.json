@@ -5,7 +5,39 @@
   "outputDirectory": "dist",
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/planos",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/criador-de-sites",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/hospedagem",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/recursos",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/templates",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/afiliados",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/blog",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/base-de-conhecimento",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/contato",
       "destination": "/index.html"
     }
   ]
