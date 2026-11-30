@@ -1,6 +1,6 @@
 # Design engineering premium — análise e adoção Emil Kowalski
 
-**Estado:** R0 — diagnóstico estático e diretriz documental; implementação NÃO iniciada.
+**Estado:** R1 — primeira implementação de motion na Home em branch isolada; aguardando CI/Preview; Production não alterada.
 **Data:** 27/11/2026 • **Repositório:** hrq16000-a11y/myhostvip • **Checkpoint analisado da main:** `9033300e3a87ff2ba25ab0ac7f558f0ded9c0b7d`.
 
 Este documento é incremental. As regras locais de AGENTS.md, DESIGN.md, segurança, SEO, arquitetura, publicação, dados e funis prevalecem. Não autoriza alterações de runtime, instalações, custos, merge ou deploy. Não substitui a homologação visual da versão efetivamente publicada. O navegador ao vivo teve timeout nesta rodada; nenhuma inspeção de screenshots, teste visual, medição de performance ou aprovação de produção é reivindicada.
@@ -74,3 +74,12 @@ Se não existirem tokens equivalentes, avaliar curva de entrada/saída `cubic-be
 GO para implementação somente com baseline visual, brief próprio da marca, propósito de cada movimento, seleção dos módulos pertinentes e uma micro-superfície definida. GO para release somente com gates locais, comparação real nos viewports, interação funcional, reduced-motion, zero regressão crítica de performance/conversão, sem novos riscos de acessibilidade, SSR/SEO e privacidade. NO-GO se movimento interferir na ação, se houver conteúdo invisível, template copiado, alteração comercial incidental, bloqueio de dados, dependência sem justificativa ou validação inconclusiva.
 
 **Registro desta rodada:** leitura de referências e arquivos; documentação proposta/registrada em branch isolada. Nenhum código de aplicação, dependência, banco, DNS ou configuração de hospedagem foi alterado por esta diretriz.
+
+
+## R1 — aplicação prática na Home (30/11/2026)
+- Branch: feat/myhostvip-home-motion-r1-20261130; base main: 7875a1e11458ff0d148815790071e68d86d6ec60.
+- Usados: animate + choreograph (entrada do Hero e transição de detalhe do guia); animation-performance (LazyMotion/domAnimation, transform/opacity, sem loop); review-animations (reduced-motion, conteúdo inicial e CTA sempre disponíveis).
+- A transição do guia ocorre somente após escolha explícita do visitante; initial=false evita ocultar o estado inicial e useReducedMotion desativa movimento quando solicitado.
+- O scroll motion foi implementado com IntersectionObserver nativo nas seções Recursos e Infraestrutura, sem esconder conteúdo. Sem nova dependência.
+- Rejeitados nesta rodada: 3D/WebGL/Canvas/GSAP/Reanimate e React Bits, pois não melhoram a decisão de hospedagem o suficiente para justificar custo/complexidade. Reanimate não foi instalado.
+- CI/Preview ainda não homologados; não declarar release ou Production.
