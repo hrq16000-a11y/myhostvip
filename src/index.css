@@ -35,6 +35,7 @@
     --ring: 142 70% 45%;
 
     --radius: 0.75rem;
+    --myhost-motion-ease-out: cubic-bezier(0.23, 1, 0.32, 1);
 
     --sidebar-background: 240 10% 5%;
     --sidebar-foreground: 0 0% 98%;
@@ -201,5 +202,62 @@
       transition: none !important;
       transform: none !important;
     }
+  }
+}
+
+
+/* R1 · MyHostVIP Home — movimento técnico, funcional e sem efeitos contínuos. */
+@keyframes myhost-hero-enter {
+  from { transform: translateY(10px); }
+  to { transform: translateY(0); }
+}
+
+.hosting-hero-copy {
+  animation: myhost-hero-enter 420ms var(--myhost-motion-ease-out) both;
+}
+
+.hosting-hero-console {
+  animation: myhost-hero-enter 480ms var(--myhost-motion-ease-out) 55ms both;
+}
+
+/* Scroll motion progressivo: texto nunca é ocultado; somente deslocamento leve. */
+main[data-myhost-motion="home"].myhost-motion-ready [data-myhost-reveal] {
+  transform: translateY(12px);
+  transition: transform 360ms var(--myhost-motion-ease-out);
+}
+
+main[data-myhost-motion="home"].myhost-motion-ready [data-myhost-reveal].is-visible {
+  transform: translateY(0);
+}
+
+.hosting-hero .hosting-press svg {
+  transition: transform 150ms var(--myhost-motion-ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .hosting-hero .hosting-press:hover svg {
+    transform: translateX(3px);
+  }
+
+  .hosting-hero .hosting-choice:not([aria-pressed="true"]):hover {
+    transform: translateY(-1px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hosting-hero-copy,
+  .hosting-hero-console {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  main[data-myhost-motion="home"].myhost-motion-ready [data-myhost-reveal] {
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .hosting-hero .hosting-press svg {
+    transform: none !important;
+    transition: none !important;
   }
 }

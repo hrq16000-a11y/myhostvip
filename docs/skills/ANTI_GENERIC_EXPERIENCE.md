@@ -23,3 +23,14 @@ Sem roteiro de arte próprio, sem hierarquia e evidência da jornada, com templa
 ## Aplicação local — MyHostVIP
 Premium técnico, comparação e contato, comunicação de condições reais e visual de infraestrutura sem benchmarks fictícios; preservar SPA canônica e piloto separado.
 
+
+
+## R1 — Home motion (30/11/2026)
+- Branch: feat/myhostvip-home-motion-r1-20261130; base main: 7875a1e11458ff0d148815790071e68d86d6ec60.
+- Três momentos úteis: entrada curta do Hero (texto/guia em sequência); transição do detalhe do plano selecionado no guia; deslocamento progressivo das seções Recursos e Infraestrutura ao entrar no viewport.
+- O guia usa Framer Motion 12 já existente, com LazyMotion/domAnimation, AnimatePresence, initial=false e useReducedMotion. Preços, tabelas, CTA, links e conteúdo inicial não são animados/ocultados.
+- CSS usa somente transform/opacity nas entradas, easing local, hover restrito a ponteiro fino e feedback curto; sem loops, sem transition:all, sem will-change.
+- Conteúdo permanece disponível sem JavaScript/IntersectionObserver e com prefers-reduced-motion. A animação do Hero mantém opacidade 1 para não esconder CTA durante a entrada.
+- Reanimate foi estudado e não instalado: skill direcionado ao Claude Code, requer Bun 1.1+ e macOS/Linux e aproximadamente 250 MB na primeira execução; não é necessário para esta composição. React Bits/GSAP/3D/Canvas foram avaliados como não necessários nesta micro-superfície; não adicionar dependências em massa.
+- Não alterado: preços/condições, planos, links WhatsApp, formulários, claims comerciais, base de conhecimento, SEO/SSR, rotas, sitemap, banco, DNS, Vercel config e piloto TanStack.
+- Validação e release: branch isolada; aguardar CI e Preview do fluxo oficial; sem merge ou publicação nesta rodada.
